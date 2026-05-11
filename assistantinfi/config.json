@@ -1,0 +1,18 @@
+{
+  "api_key": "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",
+  "language": "bn",
+  "assistant_name": "Infinity",
+  "voice_speed": 1.0,
+  "emotion_enabled": true,
+  "auto_upgrade": false,
+  "whatsapp_wait_time": 15,
+  "wake_word": "hey infinity",
+  "whisper_model": "base",
+  "elevenlabs_voice_id": "FDQcYNtvPtQjNlTyU3du",
+  "elevenlabs_api_key": "sk_1b5f960fd720bd4965b56df1fc19468f75b4651faa4ee639",
+  "search_api_key": "r3oepjMxP3Z2k8eucdC5fpDe",
+  "search_max_results": 5,
+  "max_memory_messages": 30,
+  "ui_theme": "hologram",
+  "ui_opacity": 0.95
+}
